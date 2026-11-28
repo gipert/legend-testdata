@@ -1,0 +1,41 @@
+cryostat:
+  bottom_thickness_in_mm: 0.8
+  height_in_mm: 171.0
+  side_thickness_in_mm: 1.5
+  top_thickness_in_mm: 1.5
+  width_in_mm: 101.6
+detector:
+  name: V99001A
+  position_in_mm: 8.0
+holder:
+  geometry:
+    bottom_cyl:
+      inner:
+        height_in_mm: 111.0
+        radius_in_mm: 8.0
+      outer:
+        height_in_mm: 120.5
+        radius_in_mm: 13.0
+    cylinder:
+      inner:
+        height_in_mm: 92.0
+        radius_in_mm: 41.5
+      outer:
+        height_in_mm: 95.1
+        radius_in_mm: 42.3
+    edge:
+      height_in_mm: 1.3
+    rings:
+      height_in_mm: 8.6
+      position_bottom_ring_in_mm: 51.4
+      position_top_ring_in_mm: 14.0
+      radius_in_mm: 44.5
+  position_in_mm: 7.0
+wrap:
+  geometry:
+    inner:
+      height_in_mm: 81.0
+      radius_in_mm: 40.5
+    outer:
+      height_in_mm: 82.0
+      radius_in_mm: 41.2

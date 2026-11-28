@@ -18,7 +18,8 @@ simulates it, adding its own `simprod` configuration to this folder at runtime.
   runs with the LAr instrumentation alone.
 - `hardware/detectors`: one germanium record per channel, all of them copies of
   `V99999Z` that differ only in the name, so they share its crystal record. Plus
-  the fiber modules.
+  the fiber modules, and `V99001A`, the test detector of the mock
+  _hades-metadata_ (see `../hades-metadata`), which is in no channel map.
 - `datasets`: run information, run lists and detector statuses for `p03`
   runs `r000` and `r001`, plus run information and SiPM statuses for the `p13`
   run `r003` (data type `aph`, no germanium detectors).
