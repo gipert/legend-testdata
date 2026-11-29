@@ -4,9 +4,18 @@ run0001:
   daq_settings:
     flashcam:
       card_interface: efb2
+      decay_time_in_ns: 10000
+      shaping_time_in_ns: 1000
+      signal_depth_in_samples: 10000
+      trigger_threshold: 100
   detector: V99001A
+  elog: https://elog.legend-exp.org/HADES/0
+  high_voltage_in_V: 4000
   measurement: ba_HS4_top_dlt
   run: run0001
+  run_live_time_in_s: 3600
+  run_start_time: 200101T120000
+  shifter: test
   source_position:
     phi_in_deg: 0.0
     r_in_mm: 0.0

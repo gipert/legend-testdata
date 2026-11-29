@@ -25,7 +25,9 @@ All files come from the public dummy geometry of _legend-pygeom-hades_ (commit
 - `hardware/configuration/V99001A/c1`: one run each of `ba_HS4_top_dlt`,
   `am_HS6_top_dlt` and `th_HS2_top_psa`, all on table 2 (`efb2`). The run
   fields come from `tests/dummy_prod/c1` of _legend-pygeom-hades_, with the
-  detector name changed. A run is selected with
+  detector name changed. The run information that the geometry does not use
+  (DAQ settings, elog, high voltage, live time, start time, shifter) has
+  made-up values in the format of the real files. A run is selected with
   `run_key: V99001A-c1-<measurement>-run0001`.
 
 The germanium record is the dummy ICPC of _legend-pygeom-hades_
